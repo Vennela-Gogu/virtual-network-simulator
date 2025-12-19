@@ -1,0 +1,25 @@
+{
+  "dns_records": {
+    "blocked.com": {
+      "A": "10.0.0.25"
+    }
+  },
+
+  "routing_table": [
+    {
+      "destination": "10.0.0.0/24",
+      "gateway": "10.0.0.1",
+      "interface": "eth1"
+    }
+  ],
+
+  "firewall_rules": [
+    {
+      "id": 1,
+      "action": "deny",
+      "protocol": "TCP",
+      "source_ip": "0.0.0.0/0",
+      "destination_port": "22"
+    }
+  ]
+}

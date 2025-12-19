@@ -1,0 +1,10 @@
+{
+  "example.com": {
+    "type": "A",
+    "value": "93.184.216.34"
+  },
+  "alias.com": {
+    "type": "CNAME",
+    "value": "example.com"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "dns_records": {
+    "example.com": {
+      "A": "192.168.1.10"
+    }
+  },
+
+  "routing_table": [
+    {
+      "destination": "192.168.1.0/24",
+      "gateway": "192.168.1.1",
+      "interface": "eth0"
+    }
+  ],
+
+  "firewall_rules": [
+    {
+      "id": 1,
+      "action": "allow",
+      "protocol": "TCP",
+      "source_ip": "0.0.0.0/0",
+      "destination_port": "80"
+    }
+  ]
+}

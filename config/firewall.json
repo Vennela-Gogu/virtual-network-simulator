@@ -1,0 +1,14 @@
+[
+  {
+    "rule_id": 1,
+    "action": "deny",
+    "protocol": "TCP",
+    "destination_port": 23
+  },
+  {
+    "rule_id": 2,
+    "action": "allow",
+    "protocol": "TCP",
+    "destination_port": 80
+  }
+]
